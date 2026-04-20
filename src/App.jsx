@@ -1,10 +1,13 @@
 import "./App.css";
+import { Button } from  "./components/Button.jsx";
+
 
 function App() {
   return (
     <div className="App">
       <div className="button-components-section">
-        {/* Render ตัว Button 2 แบบ */}
+        <Button variant="primary" buttonText="Large"></Button>
+        <Button variant="secondary" buttonText="Large"></Button>
       </div>
       <hr />
       <div className="alert-components-section">
